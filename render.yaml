@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: RhemaPrayerBot
+    env: docker
+    plan: starter
+    autoDeploy: true
+    healthCheckPath: /healthz
+    envVars:
+      - key: PORT
+        value: 10000
